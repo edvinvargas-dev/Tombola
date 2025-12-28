@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tómbola</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>🎟️ Tómbola</h1>
+
+    <section class="controls">
+      <div class="field">
+        <label for="min">Mínimo</label>
+        <input id="min" type="number" value="1" />
+      </div>
+
+      <div class="field">
+        <label for="max">Máximo</label>
+        <input id="max" type="number" value="50" />
+      </div>
+
+      <div class="field">
+        <label for="delay">Delay (ms)</label>
+        <input id="delay" type="number" value="40" min="0" />
+      </div>
+    </section>
+
+    <section class="buttons">
+      <button id="btnStart">Iniciar / Girar</button>
+      <button id="btnReset" class="secondary">Reiniciar</button>
+    </section>
+
+    <section class="display">
+      <p class="hint" id="status">Configura el rango y presiona Iniciar.</p>
+      <div class="ball" id="result">—</div>
+      <p class="small" id="remaining">Restantes: —</p>
+    </section>
+
+    <section class="history">
+      <h2>Historial</h2>
+      <div id="historyList" class="historyList"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
