@@ -168,3 +168,58 @@ button:disabled {
   }
 }
 
+/* =========================
+   RESPONSIVE: LANDSCAPE (TELÉFONO HORIZONTAL)
+   ========================= */
+
+/* Evita que se "corte" el contenido por falta de alto */
+@media (max-height: 520px) {
+  body {
+    align-items: start;        /* en vez de centrar vertical */
+    padding: 12px;
+    overflow-y: auto;          /* permite scroll */
+  }
+
+  .card {
+    margin: 0 auto;
+  }
+}
+
+/* Landscape típico de móviles */
+@media (max-width: 900px) and (orientation: landscape) {
+  .card {
+    padding: 14px;
+  }
+
+  /* Más compacto para ahorrar altura */
+  .controls {
+    grid-template-columns: repeat(3, 1fr); /* vuelve a 3 columnas */
+    gap: 10px;
+  }
+
+  .buttons {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  button {
+    width: auto;
+    flex: 1;
+    min-width: 140px;
+  }
+
+  /* Bola más pequeña para que quepa */
+  .ball {
+    width: 90px;
+    height: 90px;
+    font-size: 32px;
+  }
+
+  /* Historial con altura limitada y scroll */
+  .historyList {
+    max-height: 110px;
+    overflow-y: auto;
+    padding-right: 6px;
+  }
+}
+
