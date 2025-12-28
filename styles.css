@@ -111,3 +111,60 @@ button:disabled {
   border-radius: 999px;
   font-weight: 650;
 }
+
+/* =========================
+   RESPONSIVE (MÓVILES)
+   ========================= */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 768px) {
+  .controls {
+    grid-template-columns: 1fr; /* en vez de 3 columnas */
+  }
+
+  .buttons {
+    flex-direction: column; /* botones en columna */
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .ball {
+    width: 110px;
+    height: 110px;
+    font-size: 40px;
+  }
+}
+
+/* Móviles pequeños */
+@media (max-width: 420px) {
+  body {
+    padding: 14px;
+  }
+
+  .card {
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .ball {
+    width: 96px;
+    height: 96px;
+    font-size: 34px;
+  }
+
+  .historyList {
+    gap: 6px;
+  }
+
+  .pill {
+    padding: 6px 9px;
+    font-size: 14px;
+  }
+}
+
